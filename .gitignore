@@ -1,0 +1,22 @@
+# Flutter/Dart/Packages
+.dart_tool/
+.buildlog/
+.packages
+pubspec.lock
+
+# Android
+/android/.gradle/
+/android/.idea/
+/android/local.properties
+**/build/
+
+# iOS
+ios/Pods/
+ios/Runner.xcworkspace/
+
+# Misc
+.idea/
+.vscode/
+*.iml
+*.log
+build/
